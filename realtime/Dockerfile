@@ -1,0 +1,1 @@
+FROM supabase/realtime:v2.51.11
